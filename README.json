@@ -16,10 +16,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1577,
+            "open_issues": 1590,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 201389,
+            "stars": 201827,
             "topics": [
               "agent-skills"
             ]
@@ -39,10 +39,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-27T07:07:41Z",
-            "open_issues": 86,
+            "open_issues": 88,
             "owner": "nextlevelbuilder",
             "repo": "ui-ux-pro-max-skill",
-            "stars": 155035,
+            "stars": 155474,
             "topics": [
               "ai-skills",
               "antigravity",
@@ -83,7 +83,7 @@
             "open_issues": 304,
             "owner": "VoltAgent",
             "repo": "awesome-design-md",
-            "stars": 129363,
+            "stars": 129564,
             "topics": [
               "awesome-list",
               "design-md",
@@ -111,10 +111,10 @@
             "language": "CSS",
             "license": "MIT",
             "last_commit": "2026-11-11T11:56:16Z",
-            "open_issues": 56,
+            "open_issues": 58,
             "owner": "Nutlope",
             "repo": "hallmark",
-            "stars": 61999,
+            "stars": 62381,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -135,7 +135,7 @@
             "open_issues": 4,
             "owner": "emilkowalski",
             "repo": "skills",
-            "stars": 60454,
+            "stars": 60801,
             "topics": [
               "agent-skills",
               "animation",
@@ -160,10 +160,10 @@
             "language": "JavaScript",
             "license": null,
             "last_commit": "2026-11-20T19:20:13Z",
-            "open_issues": 203,
+            "open_issues": 204,
             "owner": "vercel-labs",
             "repo": "agent-skills",
-            "stars": 35024,
+            "stars": 35073,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -184,7 +184,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "huashu-design",
-            "stars": 31128,
+            "stars": 31179,
             "topics": [
               "agent-skills",
               "ai-design",
@@ -226,7 +226,7 @@
             "open_issues": 711,
             "owner": "cursor",
             "repo": "plugins",
-            "stars": 19964,
+            "stars": 20137,
             "topics": []
           },
           "first_seen": "2026-09-26T13:21:38.857Z"
@@ -247,7 +247,7 @@
             "open_issues": 2,
             "owner": "CloudAI-X",
             "repo": "threejs-skills",
-            "stars": 4491,
+            "stars": 4526,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -268,7 +268,7 @@
             "open_issues": 1,
             "owner": "jakubkrehel",
             "repo": "make-interfaces-feel-better",
-            "stars": 4334,
+            "stars": 4355,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -289,7 +289,7 @@
             "open_issues": 10,
             "owner": "OneRedOak",
             "repo": "claude-code-workflows",
-            "stars": 3926,
+            "stars": 3927,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -310,7 +310,7 @@
             "open_issues": 10,
             "owner": "Owl-Listener",
             "repo": "designer-skills",
-            "stars": 3524,
+            "stars": 3533,
             "topics": [
               "agentic",
               "agentic-ai",
@@ -342,7 +342,7 @@
             "open_issues": 4,
             "owner": "dominikmartn",
             "repo": "nothing-design-skill",
-            "stars": 2908,
+            "stars": 2907,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -363,7 +363,7 @@
             "open_issues": 2,
             "owner": "hamen",
             "repo": "material-3-skill",
-            "stars": 1615,
+            "stars": 1616,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -380,11 +380,11 @@
             "id": 1203405919,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T06:13:36Z",
-            "open_issues": 27,
+            "last_commit": "2026-11-28T04:41:52Z",
+            "open_issues": 28,
             "owner": "bitjaru",
             "repo": "styleseed",
-            "stars": 1067,
+            "stars": 1071,
             "topics": [
               "agent-skills",
               "ai-coding",
@@ -517,11 +517,11 @@
             "id": 1223170290,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:04:56Z",
-            "open_issues": 1499,
+            "last_commit": "2026-11-28T01:09:29Z",
+            "open_issues": 1496,
             "owner": "nexu-io",
             "repo": "open-design",
-            "stars": 109812,
+            "stars": 109983,
             "topics": [
               "agent-skills",
               "ai-design",
@@ -559,11 +559,11 @@
             "id": 1180745961,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T07:27:24Z",
+            "last_commit": "2026-11-28T07:25:18Z",
             "open_issues": 8,
             "owner": "JCodesMore",
             "repo": "ai-website-cloner-template",
-            "stars": 39864,
+            "stars": 39942,
             "topics": [
               "ai",
               "ai-agents",
@@ -610,7 +610,7 @@
             "open_issues": 8,
             "owner": "21st-dev",
             "repo": "magic-mcp",
-            "stars": 6683,
+            "stars": 6692,
             "topics": [
               "21st",
               "claude",
@@ -640,7 +640,7 @@
             "open_issues": 8,
             "owner": "Dammyjay93",
             "repo": "interface-design",
-            "stars": 6046,
+            "stars": 6049,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -661,7 +661,7 @@
             "open_issues": 4,
             "owner": "0xdesign",
             "repo": "design-plugin",
-            "stars": 787,
+            "stars": 788,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -682,7 +682,7 @@
             "open_issues": 0,
             "owner": "mobbin",
             "repo": "skills",
-            "stars": 87,
+            "stars": 88,
             "topics": [
               "design",
               "gemini-cli-extension",
@@ -716,7 +716,7 @@
             "open_issues": 1,
             "owner": "zarazhangrui",
             "repo": "beautiful-html-templates",
-            "stars": 5071,
+            "stars": 5077,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -733,11 +733,11 @@
             "id": 870282240,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T12:26:01Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-28T16:08:32Z",
+            "open_issues": 16,
             "owner": "paper-design",
             "repo": "shaders",
-            "stars": 4044,
+            "stars": 4047,
             "topics": [
               "react",
               "shaders",
@@ -751,7 +751,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:25:24.957Z",
+    "last_updated": "2026-11-28T17:09:35.956Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome AI tools to build beautiful UI/UX.",
@@ -760,10 +760,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-03T11:07:17Z",
-      "open_issues": 28,
+      "open_issues": 30,
       "owner": "maxbogo",
       "repo": "awesome-ai-tools-for-ui",
-      "stars": 1064,
+      "stars": 1067,
       "topics": [
         "awesome",
         "awesome-list",
