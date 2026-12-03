@@ -15,11 +15,11 @@
             "id": 1061953414,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-12-01T23:11:29Z",
-            "open_issues": 1589,
+            "last_commit": "2026-12-03T05:36:07Z",
+            "open_issues": 1597,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 203354,
+            "stars": 203848,
             "topics": [
               "agent-skills"
             ]
@@ -38,11 +38,11 @@
             "id": 1106996539,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T22:06:46Z",
+            "last_commit": "2026-12-03T10:09:42Z",
             "open_issues": 89,
             "owner": "nextlevelbuilder",
             "repo": "ui-ux-pro-max-skill",
-            "stars": 157089,
+            "stars": 157912,
             "topics": [
               "ai-skills",
               "antigravity",
@@ -79,11 +79,11 @@
             "id": 1197515131,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-10-28T15:45:40Z",
-            "open_issues": 304,
+            "last_commit": "2026-12-02T21:06:00Z",
+            "open_issues": 303,
             "owner": "VoltAgent",
             "repo": "awesome-design-md",
-            "stars": 130317,
+            "stars": 131782,
             "topics": [
               "awesome-list",
               "design-md",
@@ -111,10 +111,10 @@
             "language": "CSS",
             "license": "MIT",
             "last_commit": "2026-11-11T11:56:16Z",
-            "open_issues": 60,
+            "open_issues": 63,
             "owner": "Nutlope",
             "repo": "hallmark",
-            "stars": 64508,
+            "stars": 65760,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -131,11 +131,11 @@
             "id": 1183325896,
             "language": "Markdown",
             "license": "MIT",
-            "last_commit": "2026-11-29T17:58:00Z",
+            "last_commit": "2026-12-02T15:34:18Z",
             "open_issues": 4,
             "owner": "emilkowalski",
             "repo": "skills",
-            "stars": 61958,
+            "stars": 62327,
             "topics": [
               "agent-skills",
               "animation",
@@ -160,10 +160,10 @@
             "language": "JavaScript",
             "license": null,
             "last_commit": "2026-11-20T19:20:13Z",
-            "open_issues": 204,
+            "open_issues": 208,
             "owner": "vercel-labs",
             "repo": "agent-skills",
-            "stars": 35321,
+            "stars": 35390,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -176,7 +176,7 @@
           "repo_info": {
             "archived": false,
             "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-            "homepage": null,
+            "homepage": "https://www.huasheng.ai/skills/huashu-design/",
             "id": 1215145625,
             "language": "HTML",
             "license": "MIT",
@@ -184,7 +184,7 @@
             "open_issues": 0,
             "owner": "alchaincyf",
             "repo": "huashu-design",
-            "stars": 31430,
+            "stars": 31574,
             "topics": [
               "agent-skills",
               "ai-design",
@@ -222,11 +222,11 @@
             "id": 1140229822,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-12-01T23:23:40Z",
-            "open_issues": 734,
+            "last_commit": "2026-12-03T02:41:49Z",
+            "open_issues": 747,
             "owner": "cursor",
             "repo": "plugins",
-            "stars": 20911,
+            "stars": 21233,
             "topics": []
           },
           "first_seen": "2026-09-26T13:21:38.857Z"
@@ -247,7 +247,7 @@
             "open_issues": 2,
             "owner": "CloudAI-X",
             "repo": "threejs-skills",
-            "stars": 4658,
+            "stars": 4750,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -268,7 +268,7 @@
             "open_issues": 1,
             "owner": "jakubkrehel",
             "repo": "make-interfaces-feel-better",
-            "stars": 4433,
+            "stars": 4451,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -310,7 +310,7 @@
             "open_issues": 11,
             "owner": "Owl-Listener",
             "repo": "designer-skills",
-            "stars": 3571,
+            "stars": 3583,
             "topics": [
               "agentic",
               "agentic-ai",
@@ -342,7 +342,7 @@
             "open_issues": 4,
             "owner": "dominikmartn",
             "repo": "nothing-design-skill",
-            "stars": 2911,
+            "stars": 2915,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -363,7 +363,7 @@
             "open_issues": 2,
             "owner": "hamen",
             "repo": "material-3-skill",
-            "stars": 1626,
+            "stars": 1629,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -426,7 +426,7 @@
             "open_issues": 1,
             "owner": "s0xDk",
             "repo": "refactoring-ui-skill",
-            "stars": 715,
+            "stars": 717,
             "topics": []
           },
           "first_seen": "2026-09-26T13:21:38.857Z"
@@ -517,11 +517,11 @@
             "id": 1223170290,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T01:20:55Z",
-            "open_issues": 1503,
+            "last_commit": "2026-12-03T09:59:46Z",
+            "open_issues": 1517,
             "owner": "nexu-io",
             "repo": "open-design",
-            "stars": 110643,
+            "stars": 110825,
             "topics": [
               "agent-skills",
               "ai-design",
@@ -559,11 +559,11 @@
             "id": 1180745961,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T21:49:06Z",
+            "last_commit": "2026-12-03T07:38:19Z",
             "open_issues": 10,
             "owner": "JCodesMore",
             "repo": "ai-website-cloner-template",
-            "stars": 40210,
+            "stars": 40453,
             "topics": [
               "ai",
               "ai-agents",
@@ -610,7 +610,7 @@
             "open_issues": 9,
             "owner": "21st-dev",
             "repo": "magic-mcp",
-            "stars": 6714,
+            "stars": 6764,
             "topics": [
               "21st",
               "claude",
@@ -640,7 +640,7 @@
             "open_issues": 8,
             "owner": "Dammyjay93",
             "repo": "interface-design",
-            "stars": 6071,
+            "stars": 6075,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -682,7 +682,7 @@
             "open_issues": 0,
             "owner": "mobbin",
             "repo": "skills",
-            "stars": 93,
+            "stars": 95,
             "topics": [
               "design",
               "gemini-cli-extension",
@@ -716,7 +716,7 @@
             "open_issues": 1,
             "owner": "zarazhangrui",
             "repo": "beautiful-html-templates",
-            "stars": 5106,
+            "stars": 5118,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:51.605Z"
@@ -733,11 +733,11 @@
             "id": 870282240,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T18:34:44Z",
+            "last_commit": "2026-12-02T12:23:03Z",
             "open_issues": 15,
             "owner": "paper-design",
             "repo": "shaders",
-            "stars": 4076,
+            "stars": 4087,
             "topics": [
               "react",
               "shaders",
@@ -751,7 +751,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:05:10.700Z",
+    "last_updated": "2026-12-03T10:36:08.900Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome AI tools to build beautiful UI/UX.",
@@ -760,10 +760,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-03T11:07:17Z",
-      "open_issues": 33,
+      "open_issues": 35,
       "owner": "maxbogo",
       "repo": "awesome-ai-tools-for-ui",
-      "stars": 1076,
+      "stars": 1078,
       "topics": [
         "awesome",
         "awesome-list",
